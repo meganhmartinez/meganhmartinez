@@ -2,7 +2,7 @@
 
 **`Theoretical Physics`** **`Astrophysics`**
 
-I am a theoretical physics graduate from Trinity College Dublin intersted in theoretical astrophysics and black holes. Keep scrolling to find out about my projects. These include the recent RASTI submission analysing orientation angles of galaxy images, along with my undergraduate thesis applying numerical methods to the ssystem of equations governing the collapse of primordial black holes. This year I am starting my PhD research in the University of Manchester, in the field of astrophysics.
+I am a Theoretical Astrophysics PhD student in the University of Manchester with a Theoretical Physics Degree from Trinity College Dublin. Primarily, I focus on general relativity and its signatures in observational data. Keep scrolling to find out about my projects. These include the recent RASTI submission analysing orientation angles of galaxy images, along with my undergraduate thesis applying numerical methods to the system of equations governing the collapse of primordial black holes. 
 
 ### 🔗 Connect with me:
 <a href="https://www.linkedin.com/in/megan-h-martinez-070239239">
